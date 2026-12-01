@@ -166,6 +166,8 @@ const RW_EXTRA_USD_PER_CREDIT = 0.01; // 追加クレジットは公開されて
 // usdPerCreditExtraは各ツールのエントリープランの実質単価から算出した参考値(公式の追加購入単価が非公開のため)。
 // 公式の追加購入単価が確認できたツールはextraLabelにその出典を書き、その単価を使う。
 const CREDIT5S_TOOLS = {
+  // Kling AI: 公式の会員プランページ(kling.ai/app/membership/membership-plan、2026-12-02確認)の月払いの定価(セール前の取り消し線の値)。
+  // Premierは付与量8,000〜38,000から選べるので8,000の値。旧Ultra($180・26,000)はなくなり、上位はUltra+($619・57,000)。
   kling: {
     name: 'Kling AI', url: 'https://kling.ai/',
     creditsPer5Sec: 40, usdPerCreditExtra: 0.015,
@@ -173,7 +175,7 @@ const CREDIT5S_TOOLS = {
       standard: { label: 'Standard($10)', priceUsd: 10, credits: 660 },
       pro:      { label: 'Pro($37)', priceUsd: 37, credits: 3000 },
       premier:  { label: 'Premier($92)', priceUsd: 92, credits: 8000 },
-      ultra:    { label: 'Ultra($180)', priceUsd: 180, credits: 26000 },
+      ultra:    { label: 'Ultra+($619)', priceUsd: 619, credits: 57000 },
     },
   },
   // Luma: 公式料金ページ(lumalabs.ai/pricing、2026-10-16確認)。5秒の消費量はRay3.2・720p・SDRの100クレジット。
@@ -197,14 +199,15 @@ const CREDIT5S_TOOLS = {
       fancy:   { label: 'Fancy($95)', priceUsd: 95, credits: 8550 },
     },
   },
+  // PixVerse: 公式のプランページ(app.pixverse.ai/subscribe、2026-12-02確認)の月払いの値。以前は年払いの月額($8〜$149)を載せていた。
   pixverse: {
     name: 'PixVerse', url: 'https://pixverse.ai/',
-    creditsPer5Sec: 135, usdPerCreditExtra: 0.00667,
+    creditsPer5Sec: 135, usdPerCreditExtra: 10 / 1200,
     plans: {
-      standard: { label: 'Standard($8)', priceUsd: 8, credits: 1200 },
-      pro:      { label: 'Pro($24)', priceUsd: 24, credits: 6000 },
-      premium:  { label: 'Premium($48)', priceUsd: 48, credits: 15000 },
-      ultra:    { label: 'Ultra($149)', priceUsd: 149, credits: 25000 },
+      standard: { label: 'Standard($10)', priceUsd: 10, credits: 1200 },
+      pro:      { label: 'Pro($30)', priceUsd: 30, credits: 6000 },
+      premium:  { label: 'Premium($60)', priceUsd: 60, credits: 15000 },
+      ultra:    { label: 'Ultra($199)', priceUsd: 199, credits: 30000 },
     },
   },
   veo: {
