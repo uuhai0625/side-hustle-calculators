@@ -89,7 +89,7 @@ let timer = null;
     clearTimeout(timer);
     timer = setTimeout(computeAndRender, 300);
   });
-  el.addEventListener('keydown', (e) => { if (e.key === 'Enter') document.getElementById('btn-calc').click(); });
+  el.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229 && !e.repeat) document.getElementById('btn-calc').click(); });
 });
 
 applyGenre();

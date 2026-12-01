@@ -522,11 +522,11 @@ function legacyCopyFallback(text) {
 }
 
 btnCopyLink.addEventListener('click', async () => {
-  const original = btnCopyLink.textContent;
+  const original = btnCopyLink.dataset.label || (btnCopyLink.dataset.label = btnCopyLink.textContent); // 2秒以内の2回目でも元の文字に戻す
   const showCopied = () => {
     btnCopyLink.textContent = 'コピーしました ✓';
     btnCopyLink.classList.add('copied');
-    setTimeout(() => { btnCopyLink.textContent = original; btnCopyLink.classList.remove('copied'); }, 2000);
+    clearTimeout(btnCopyLink.resetTimer); btnCopyLink.resetTimer = setTimeout(() => { btnCopyLink.textContent = original; btnCopyLink.classList.remove('copied'); }, 2000);
   };
   const url = shareUrl('copy_link');
   try {
@@ -554,11 +554,11 @@ const btnCopyEmbed = document.getElementById('btn-copy-embed');
 const embedCodeField = document.getElementById('embed-code');
 if (btnCopyEmbed && embedCodeField) {
   btnCopyEmbed.addEventListener('click', async () => {
-    const original = btnCopyEmbed.textContent;
+    const original = btnCopyEmbed.dataset.label || (btnCopyEmbed.dataset.label = btnCopyEmbed.textContent); // 2秒以内の2回目でも元の文字に戻す
     const showCopied = () => {
       btnCopyEmbed.textContent = 'コピーしました ✓';
       btnCopyEmbed.classList.add('copied');
-      setTimeout(() => { btnCopyEmbed.textContent = original; btnCopyEmbed.classList.remove('copied'); }, 2000);
+      clearTimeout(btnCopyEmbed.resetTimer); btnCopyEmbed.resetTimer = setTimeout(() => { btnCopyEmbed.textContent = original; btnCopyEmbed.classList.remove('copied'); }, 2000);
     };
     const text = embedCodeField.value;
     try {
@@ -577,11 +577,11 @@ if (btnCopyEmbed && embedCodeField) {
 
 if (btnCopyCitation) {
   btnCopyCitation.addEventListener('click', async () => {
-    const original = btnCopyCitation.textContent;
+    const original = btnCopyCitation.dataset.label || (btnCopyCitation.dataset.label = btnCopyCitation.textContent); // 2秒以内の2回目でも元の文字に戻す
     const showCopied = () => {
       btnCopyCitation.textContent = 'コピーしました ✓';
       btnCopyCitation.classList.add('copied');
-      setTimeout(() => { btnCopyCitation.textContent = original; btnCopyCitation.classList.remove('copied'); }, 2000);
+      clearTimeout(btnCopyCitation.resetTimer); btnCopyCitation.resetTimer = setTimeout(() => { btnCopyCitation.textContent = original; btnCopyCitation.classList.remove('copied'); }, 2000);
     };
     const text = citationText();
     try {

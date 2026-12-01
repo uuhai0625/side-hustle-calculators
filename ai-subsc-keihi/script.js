@@ -141,10 +141,10 @@ function legacyCopyFallback(text) {
 }
 
 btnCopyLink.addEventListener('click', async () => {
-  const original = btnCopyLink.textContent;
+  const original = btnCopyLink.dataset.label || (btnCopyLink.dataset.label = btnCopyLink.textContent); // 2秒以内の2回目でも元の文字に戻す
   const showCopied = () => {
     btnCopyLink.textContent = 'コピーしました ✓';
-    setTimeout(() => { btnCopyLink.textContent = original; }, 2000);
+    clearTimeout(btnCopyLink.resetTimer); btnCopyLink.resetTimer = setTimeout(() => { btnCopyLink.textContent = original; }, 2000);
   };
   const url = shareUrl('copy_link');
   try {
