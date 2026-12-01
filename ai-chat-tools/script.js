@@ -32,7 +32,7 @@ const RECOMMENDATIONS = {
   writing: {
     light: { headline: 'ChatGPTかClaudeの無料版で十分', advice: 'どちらも無料版で試せます。文章の言い回しや構成の質にこだわりたい場合はClaude、要約・情報整理も併せて使いたい場合はChatGPTが選ばれやすい傾向です。' },
     daily: { headline: 'Claude Pro($20/月・約¥3,180)', advice: '文章作成・壁打ちを毎日使うなら、Claude Proが「無料版の少なくとも5倍」の利用枠を提供します。ChatGPT Plus(約¥3,180/月)も同価格帯の選択肢です。' },
-    heavy: { headline: 'Claude Pro、上限に当たるならMaxへ', advice: '仕事レベルで毎日フル活用する場合、Claude Proから始めて、上限に当たる頻度が高いようならMax 5x($100/月・約¥15,900)への切り替えを検討してください。' },
+    heavy: { headline: 'Claude Pro、上限に当たるならMaxへ', advice: '仕事レベルで毎日フル活用する場合、Claude Proから始めて、上限に当たる頻度が高いようならMax($100/月・約¥15,900)への切り替えを検討してください。' },
   },
   research: {
     light: { headline: 'ChatGPTの無料版で十分', advice: 'Deep Research機能は無料版でも利用回数は上限付きながら使えます。たまにの利用なら無料版の上限内に収まることが多いです。' },

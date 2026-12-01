@@ -186,14 +186,14 @@ const CREDIT5S_TOOLS = {
       ultra: { label: 'Ultra($300)', priceUsd: 300, credits: 150000 },
     },
   },
-  // Pika: 公式料金ページ(pika.art/pricing、2026-10-16確認)。5秒の消費量は同ページの目安表にあるSeedance 2.5・720p・5秒の122クレジット。
+  // Pika: 公式料金ページ(pika.art/pricing、2026-12-02確認)。5秒の消費量は同ページの目安表にあるSeedance 2.5・720p・5秒の122クレジット。
   // 追加購入は公式の「60 credits per $1」(パックは$25から)。
   pika: {
     name: 'Pika', url: 'https://pika.art/',
     creditsPer5Sec: 122, usdPerCreditExtra: 1 / 60, extraLabel: 'Pika公式の追加購入単価(1ドルあたり60クレジット、購入は$25の1,500クレジットから)',
     plans: {
-      starter: { label: 'Starter($10)', priceUsd: 10, credits: 900 },
-      creator: { label: 'Creator($35)', priceUsd: 35, credits: 3150 },
+      starter: { label: 'Starter($10)', priceUsd: 10, credits: 600 },
+      creator: { label: 'Creator($35)', priceUsd: 35, credits: 2600 },
       fancy:   { label: 'Fancy($95)', priceUsd: 95, credits: 8550 },
     },
   },
@@ -211,7 +211,7 @@ const CREDIT5S_TOOLS = {
     name: 'Google Veo', url: 'https://deepmind.google/models/veo/',
     creditsPer5Sec: 100, usdPerCreditExtra: 0.02,
     plans: {
-      plus:  { label: 'AI Plus($7.99)', priceUsd: 7.99, credits: 200 },
+      plus:  { label: 'AI Plus($4.99)', priceUsd: 4.99, credits: 200 },
       pro:   { label: 'AI Pro($19.99)', priceUsd: 19.99, credits: 1000 },
       ultra: { label: 'AI Ultra($99.99)', priceUsd: 99.99, credits: 10000 },
     },
