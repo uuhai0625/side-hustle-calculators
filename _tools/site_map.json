@@ -225,9 +225,9 @@
      "reason": "運営者の実例で始め方の流れを確認"
     },
     {
-     "slug": "genre-erabi",
+     "slug": "invoice-hantei",
      "query": "",
-     "reason": "ほかのAI副業と費用・取り分を比較"
+     "reason": "インボイスに登録した場合の消費税を比較"
     }
    ]
   },
@@ -272,6 +272,28 @@
      "slug": "furusato-nozei",
      "query": "",
      "reason": "経費を引いた所得でふるさと納税の上限を試算"
+    }
+   ]
+  },
+  "invoice-hantei": {
+   "category": "calc",
+   "label": "インボイス登録の判定と消費税の計算機(副業向け)",
+   "icon": "<path d=\"M5 3h10l4 4v14H5z\"/><path d=\"M15 3v4h4\"/><path d=\"m9 14 2 2 4-4\"/>",
+   "next": [
+    {
+     "slug": "fukugyo-zeikin",
+     "query": "",
+     "reason": "所得税・住民税と確定申告が要るかを確認"
+    },
+    {
+     "slug": "ai-subsc-keihi",
+     "query": "",
+     "reason": "AI代のうち経費にできる額と仕訳を確認"
+    },
+    {
+     "slug": "keihi-anbun",
+     "query": "",
+     "reason": "電気代・家賃などを時間や面積で按分"
     }
    ]
   },

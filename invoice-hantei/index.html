@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/* utm_source等だけの流入では結果欄を出さない */ if (/[?&](sales)=/.test(location.search)) document.documentElement.classList.add('qshow');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>副業のインボイス登録は必要?消費税の計算機(2割特例・3割特例・簡易課税)|AI副業そろばん</title>
+<meta name="description" content="副業の売上と経費から、インボイスに登録した場合に納める消費税の目安を、本則課税・2割特例(2026年分まで)・3割特例(2027・2028年分)・簡易課税で比べます。登録しない場合に取引先の負担がいくら増えるかもわかります。">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="副業のインボイス登録は必要?消費税の計算機(2割特例・3割特例・簡易課税)|AI副業そろばん">
+<meta property="og:description" content="副業の売上と経費から、インボイスに登録した場合の消費税を2割特例・3割特例・簡易課税で比べ、登録しない場合の取引先の負担もわかる計算機です。">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://uuhai0625.github.io/side-hustle-calculators/invoice-hantei/">
+<meta property="og:image" content="https://uuhai0625.github.io/side-hustle-calculators/images/og-image.jpg">
+<meta property="og:image:width" content="1520">
+<meta property="og:image:height" content="800">
+<link rel="canonical" href="https://uuhai0625.github.io/side-hustle-calculators/invoice-hantei/">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="副業のインボイス登録は必要?消費税の計算機">
+<meta name="twitter:description" content="副業の売上と経費から、インボイスに登録した場合の消費税を2割特例・3割特例・簡易課税で比べ、登録しない場合の取引先の負担もわかる計算機です。">
+<meta name="twitter:image" content="https://uuhai0625.github.io/side-hustle-calculators/images/og-image.jpg">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230a0d0c'/><rect x='6' y='7' width='20' height='18' rx='3' fill='none' stroke='%2335f2b0' stroke-width='2'/><line x1='6' y1='16' x2='26' y2='16' stroke='%2335f2b0' stroke-width='2'/><circle cx='11' cy='11.5' r='2.4' fill='%2335f2b0'/><circle cx='21' cy='11.5' r='2.4' fill='%2335f2b0'/><circle cx='11' cy='20.5' r='2.4' fill='%23ffb454'/><circle cx='21' cy='20.5' r='2.4' fill='%2335f2b0'/></svg>">
+<meta name="theme-color" content="#0a0d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=20261129">
+<style>
+#result-card .result-sub { text-align: left; font-family: inherit; }
+#result-card .result-advice ul { margin: 0; padding-left: 1.2em; }
+#result-card .result-advice li { margin: 4px 0 0; }
+#hikaku .rate-table-feature { min-width: 0; }
+#hikaku .rate-table-feature th:last-child { color: var(--ink-sub); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "mainEntity": [
+    { "@type": "Question", "name": "会社員の副業でもインボイスの登録は必要ですか?", "acceptedAnswer": { "@type": "Answer", "text": "義務ではありません。前々年の売上が1,000万円以下(前年1〜6月の売上か給与の支払額も1,000万円以下)なら、登録しなければ消費税を納めなくてよい免税事業者のままです。登録すると、売上が少なくても消費税を納めることになります。取引先が会社や個人事業主で、登録を求められているかどうかが決め手になります。" } },
+    { "@type": "Question", "name": "2割特例はいつまで使えますか?", "acceptedAnswer": { "@type": "Answer", "text": "個人は2026年分の申告までです。2027年分と2028年分は、個人だけが使える3割特例(売上の消費税の30%を納める)に変わります。どちらも、登録しなければ免税事業者だった人が対象で、事前の届出は要らず、確定申告書に書くだけで使えます。" } },
+    { "@type": "Question", "name": "登録をやめたいときは、いつまでに届け出ればいいですか?", "acceptedAnswer": { "@type": "Answer", "text": "やめたい年の初日から数えて15日前の日までに、登録取消届出書を出します。2027年分からやめるなら、2026年12月17日までです。ただし、免税事業者から登録した人は、登録日から2年を過ぎる日を含む年までは、取り消しても消費税を納めます(2023年10月1日を含む年に登録した人を除く)。" } },
+    { "@type": "Question", "name": "イラストや文章のAI副業は、簡易課税の第何種ですか?", "acceptedAnswer": { "@type": "Answer", "text": "国税庁の判定表では、デザイン業・著述業・映像制作業は第五種(みなし仕入率50%)です。電子書籍などの出版は第三種(70%)になることがあります。LINEスタンプなど判定表に例がない売上は個別に判定するので、迷ったら税務署に確かめてください。" } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "インボイス登録の判定と消費税の計算機(副業向け)",
+  "url": "https://uuhai0625.github.io/side-hustle-calculators/invoice-hantei/",
+  "description": "副業の売上と経費から、インボイスに登録した場合に納める消費税の目安を、本則課税・2割特例・3割特例・簡易課税で比べる無料ツールです。登録しない場合に取引先の負担がいくら増えるかもわかります。",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  },
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02"
+}
+</script>
+<!-- breadcrumb-ld:start 自動生成: _tools/build_nav.py(手編集すると次回実行で上書きされる) -->
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI副業そろばん", "item": "https://uuhai0625.github.io/side-hustle-calculators/"}, {"@type": "ListItem", "position": 2, "name": "インボイス登録の判定と消費税の計算機(副業向け)", "item": "https://uuhai0625.github.io/side-hustle-calculators/invoice-hantei/"}]}
+</script>
+<!-- breadcrumb-ld:end -->
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-logo heading-font" href="../">AI副業<span class="accent">そろばん</span></a>
+    <h1 class="site-tagline">副業のインボイス登録は必要?消費税の計算機(2割特例・3割特例・簡易課税)</h1>
+    <!-- site-nav:start 自動生成: _tools/build_nav.py(手編集すると次回実行で上書きされる) -->
+    <nav class="site-nav" aria-label="カテゴリ">
+      <a href="../#hajime">始める方へ</a><a href="../#calc" aria-current="true">計算機</a><a href="../#toolguide">ツール選び</a><a href="../#kaisetsu">深掘り解説</a><a href="../#craft">道具ガイド</a>
+    </nav>
+    <!-- site-nav:end -->
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- breadcrumb:start 自動生成: _tools/build_nav.py(手編集すると次回実行で上書きされる) -->
+  <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../">トップ</a></li><li><a href="../#calc">計算機</a></li><li aria-current="page">インボイス登録の判定と消費税の計算機(副業向け)</li></ol></nav>
+  <!-- breadcrumb:end -->
+  <p class="stage-note">AIでイラスト・文章・動画などを作って売る副業の人が、インボイス(適格請求書発行事業者)に登録するかを決めるための計算機です。売上と経費を入れると、登録した場合に納める消費税の目安を、使える計算方法ごとに比べます。登録しない場合に取引先の負担がいくら増えるかもわかります。このページには広告(PR)を含み、該当箇所に「PR」と表示しています。</p>
+
+  <div class="manner-box show">
+    <h2>結論(2026年12月時点)</h2>
+    <ul>
+      <li><strong>登録は義務ではない:</strong> 前々年の売上が1,000万円以下(前年1〜6月の売上か給与の支払額も1,000万円以下)なら、登録しなければ消費税は納めなくてよい(免税事業者)。登録すると、売上が少なくても納めます。</li>
+      <li><strong>登録した場合の軽くなる計算:</strong> 2026年分は<strong>2割特例</strong>(売上の消費税の20%)、2027年分・2028年分は個人だけの<strong>3割特例</strong>(30%)。どちらも届出は要りません。2029年分からは、本則課税か簡易課税(イラスト・文章・動画は50%)です。</li>
+      <li><strong>登録しない場合:</strong> 取引先が一般課税(本則課税)で申告していると、払った消費税の一部しか差し引けず、取引先の負担が増えます。差し引ける割合は2026年10月〜2028年9月が70%、その後2030年9月までが50%です。取引先が簡易課税や特例を使っていれば、取引先の負担は変わりません。</li>
+      <li><strong>やめる期限:</strong> 2027年分から登録をやめるなら、2026年12月17日までに登録取消届出書を出します。免税事業者から新しく登録した人は、登録した日から2年を過ぎる日を含む年まではやめられません。</li>
+    </ul>
+  </div>
+
+  <div class="calc-layout">
+  <div class="calc-card">
+    <div class="field">
+      <label for="select-year">何年分の消費税を計算しますか</label>
+      <select id="select-year">
+        <option value="2026">2026年分(2027年3月31日までに申告)</option>
+        <option value="2027" selected>2027年分(2028年3月31日までに申告)</option>
+        <option value="2028">2028年分</option>
+        <option value="2029">2029年分</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="select-client">主な売り先</label>
+      <select id="select-client" aria-describedby="client-hint">
+        <option value="business" selected>会社・個人事業主に売る</option>
+        <option value="consumer">一般の人に売る</option>
+      </select>
+      <span class="field-hint" id="client-hint">依頼を受けて作る仕事は「会社・個人事業主」。LINEスタンプやストック素材など販売サイト経由の売上は、サイトの規約で取引の相手(サイトか買う人か)が決まり、サイトが相手なら「会社・個人事業主」に近くなります。</span>
+    </div>
+    <div class="field">
+      <label for="input-sales">副業の1年間の売上(税込、円)</label>
+      <input type="text" id="input-sales" inputmode="numeric" value="600000" aria-describedby="sales-hint">
+      <span class="field-hint" id="sales-hint">見込みでかまいません。消費税込みで受け取った金額として計算します。海外の会社・海外のサイトからの売上は、消費税がかからない(輸出免税など)ことが多いので入れないでください(1,000万円の判定には入ります)。</span>
+    </div>
+    <div class="field">
+      <label for="input-expense">副業の経費のうち消費税がかかっているもの(税込、円)</label>
+      <input type="text" id="input-expense" inputmode="numeric" value="80000" aria-describedby="expense-hint">
+      <span class="field-hint" id="expense-hint">AIツールの月額・機材など。本則課税の計算だけに使います。海外のサービスは、請求書に日本の消費税が書かれているものだけ入れてください。経費にできる額は<a href="../ai-subsc-keihi/">AIサブスクの経費計算機</a>で出せます。</span>
+    </div>
+    <div class="field">
+      <label class="check-label"><input type="checkbox" id="check-over"> 前々年の売上が1,000万円を超えている(前年1〜6月の売上と給与の支払額が、どちらも1,000万円を超えている場合も)</label>
+    </div>
+    <button class="btn-calc" id="btn-calc" type="button">消費税を計算する</button>
+  </div>
+
+  <p class="sr-only" id="result-live" role="status" aria-live="polite"></p>
+  <div class="result-card" id="result-card">
+    <p class="result-label">登録したら納める消費税(1年分の目安)</p>
+    <p class="result-amount"><span class="yen">¥</span><span id="result-amount">--</span></p>
+    <p class="result-note" id="result-note"></p>
+    <ul class="result-judge" id="result-judge"></ul>
+    <p class="result-sub" id="result-sub"></p>
+    <div class="result-advice" id="result-advice"></div>
+    <div class="share-row" id="share-row">
+      <button class="share-btn" id="btn-copy-link" type="button">結果のURLをコピー</button>
+    </div>
+    <p class="result-note">コピーするURLには、選んだ年・売り先と、入力した売上・経費が含まれます。</p>
+  </div>
+  </div>
+
+  <div class="detail-section" id="hikaku">
+    <h2>消費税の計算方法の比べ方</h2>
+    <div class="rate-table-wrap" tabindex="0" role="region" aria-label="消費税の計算方法の一覧">
+    <table class="rate-table rate-table-feature">
+      <thead><tr><th scope="col">計算方法</th><th scope="col">納める額</th><th scope="col">使える年と条件</th></tr></thead>
+      <tr><td>2割特例</td><td>売上の消費税 × 20%</td><td>個人は2026年分まで。登録しなければ免税事業者だった人。届出は不要</td></tr>
+      <tr><td>3割特例</td><td>売上の消費税 × 30%</td><td>個人の2027年分・2028年分。登録しなければ免税事業者だった人。届出は不要(課税期間を短くしている人などは使えない)</td></tr>
+      <tr><td>簡易課税(第五種)</td><td>売上の消費税 × 50%</td><td>前々年の売上が5,000万円以下。原則は使いたい年の前の年の12月31日までに届出(2割特例・3割特例を使った翌年や、免税事業者から登録した年は例外あり)、原則2年続ける</td></tr>
+      <tr><td>本則課税</td><td>売上の消費税 − 経費の消費税</td><td>届出なしで使える。経費の請求書(インボイス)と帳簿を残す</td></tr>
+    </table>
+    </div>
+    <p>税込の経費が売上の80%以下なら2026年分は2割特例が、70%以下なら2027年分・2028年分は3割特例が、本則課税より少なくなります。2029年分からは特例がなくなり、税込の経費が売上の50%より少なければ簡易課税のほうが少なくなります。3割特例を使った翌年(2029年分)は、その年の申告期限までに届出を出せば簡易課税を使えます。</p>
+  </div>
+
+  <div class="detail-section" id="kubun">
+    <h2>簡易課税の事業区分(AI副業でよくあるもの)</h2>
+    <p>国税庁の判定表では、イラスト・デザイン(デザイン業)、文章を書く仕事(著述業)、動画の制作・編集(映像制作業)は<strong>第五種(みなし仕入率50%)</strong>です。電子書籍や絵本などの出版は<strong>第三種(70%)</strong>になることがあり、その場合は納める額が売上の消費税の30%になります。LINEスタンプの販売のように判定表に例がない売上は個別に判定するので、この計算機では第五種として計算しています。迷ったら税務署に確かめてください。</p>
+  </div>
+
+  <div class="detail-section" id="calc-basis">
+    <h2>この計算機の計算根拠</h2>
+    <p class="calc-formula">売上の消費税 = 売上(税込) × 10/110<br>本則課税 = 売上の消費税 − 経費の消費税(経費 × 10/110)<br>2割特例 = 売上の消費税 × 20%、3割特例 = × 30%、簡易課税(第五種) = × 50%<br>取引先の負担の増え方 = 売上の消費税 × (1 − 取引先が差し引ける割合)(取引先が一般課税で、税込の価格を変えない場合)</p>
+    <p>消費税は国税7.8%と地方消費税2.2%の合計10%で計算し、納める額は100円未満を切り捨てた目安です(実際の申告では課税標準額の千円未満を切り捨て、国税と地方消費税を分けて計算するため、100円前後ずれることがあります)。軽減税率の売上・経費と、海外への売上(輸出免税など)は入れていません。1年を通して登録している場合の計算で、年の途中で登録した年は、登録した日からの売上だけが対象です。本則課税で経費の消費税のほうが多いときは0円と表示しています(実際は還付になることがあります)。取引先が差し引ける割合は、免税事業者からの仕入れの経過措置で、2026年9月までが80%、2026年10月〜2028年9月が70%、2028年10月〜2030年9月が50%、2030年10月〜2031年9月が30%です。年の途中で割合が変わる年は、幅で表示しています。所得税・住民税は別にかかるので、<a href="../fukugyo-zeikin/">副業の税金計算機</a>で確かめてください。</p>
+  </div>
+
+  <div class="detail-section" id="kaikei-soft">
+    <h2>帳簿づけと申告を楽にしたい人へ(会計ソフト)</h2>
+    <p>インボイスに登録すると、消費税の申告(翌年3月31日まで)も加わります。売上と経費の記録や申告書づくりを自動にしたい人は、確定申告ソフトを使う方法もあります。無料プランには機能の制限があり、料金や無料で使える範囲、消費税の申告に対応しているプランは変わることがあるので、各社のページで確かめてください。</p>
+    <div class="tool-cta a8-cta" id="a8-mf" role="group" aria-label="PR マネーフォワード クラウド確定申告">
+      <span class="tool-cta-text"><span class="tool-cta-title"><a href="https://px.a8.net/svt/ejp?a8mat=4BEIP8+FIGNR6+4JGQ+BWVTE" rel="nofollow">無料の確定申告自動化ソフト マネーフォワード クラウド確定申告</a>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEIP8+FIGNR6+4JGQ+BWVTE" alt=""></span></span>
+      <span class="aff-pr">PR</span>
+    </div>
+  </div>
+
+  <div class="helpful-box" role="group" aria-label="このページの評価">
+    <p>このページは役に立ちましたか?</p>
+    <div class="helpful-buttons"><button type="button" data-helpful="yes" aria-pressed="false">はい</button><button type="button" data-helpful="no" aria-pressed="false">いいえ</button></div>
+    <p class="helpful-thanks"></p>
+  </div>
+
+  <p class="follow-x">制作の裏側や新しいツールの告知は <a href="https://x.com/uuhai0625" target="_blank" rel="noopener">@uuhai0625</a> で発信しています</p>
+
+  <div class="faq-section">
+    <h2>よくある質問</h2>
+    <details class="faq-item">
+      <summary>会社員の副業でもインボイスの登録は必要ですか?</summary>
+      <p>義務ではありません。前々年の売上が1,000万円以下(前年1〜6月の売上か給与の支払額も1,000万円以下)なら、登録しなければ消費税を納めなくてよい免税事業者のままです。登録すると、売上が少なくても消費税を納めることになります。取引先が会社や個人事業主で、登録を求められているかどうかが決め手になります。</p>
+    </details>
+    <details class="faq-item">
+      <summary>2割特例はいつまで使えますか?</summary>
+      <p>個人は2026年分の申告までです。2027年分と2028年分は、個人だけが使える3割特例(売上の消費税の30%を納める)に変わります。どちらも、登録しなければ免税事業者だった人が対象で、事前の届出は要らず、確定申告書に書くだけで使えます。</p>
+    </details>
+    <details class="faq-item">
+      <summary>登録をやめたいときは、いつまでに届け出ればいいですか?</summary>
+      <p>やめたい年の初日から数えて15日前の日までに、登録取消届出書を出します。2027年分からやめるなら、2026年12月17日までです。ただし、免税事業者から登録した人は、登録日から2年を過ぎる日を含む年までは、取り消しても消費税を納めます(2023年10月1日を含む年に登録した人を除く)。</p>
+    </details>
+    <details class="faq-item">
+      <summary>イラストや文章のAI副業は、簡易課税の第何種ですか?</summary>
+      <p>国税庁の判定表では、デザイン業・著述業・映像制作業は第五種(みなし仕入率50%)です。電子書籍などの出版は第三種(70%)になることがあります。LINEスタンプなど判定表に例がない売上は個別に判定するので、迷ったら税務署に確かめてください。</p>
+    </details>
+  </div>
+
+  <p class="rate-source">参考: <a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/index.htm" target="_blank" rel="noopener">国税庁「令和8年度税制改正特集」(インボイス)</a>、<a href="https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2026/explanation/PDF/p0823-0860.pdf" target="_blank" rel="noopener">財務省「令和8年度 税制改正の解説」消費税法等の改正</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6501.htm" target="_blank" rel="noopener">タックスアンサーNo.6501 納税義務の免除</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6505.htm" target="_blank" rel="noopener">No.6505 簡易課税制度</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6601.htm" target="_blank" rel="noopener">No.6601 消費税の確定申告</a>、<a href="https://www.nta.go.jp/law/shitsugi/shohi/20/05.htm" target="_blank" rel="noopener">質疑応答事例 簡易課税の事業区分(情報通信業・出版業)</a>、<a href="https://www.nta.go.jp/law/shitsugi/shohi/20/07.htm" target="_blank" rel="noopener">同(専門・技術サービス業)</a>、<a href="https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/hojin/annai/invoice_07.htm" target="_blank" rel="noopener">国税庁 登録の取消しの手続</a>(いずれも2026年12月2日確認)</p>
+
+  <!-- related:start 自動生成: _tools/build_nav.py(手編集すると次回実行で上書きされる) -->
+  <nav class="related-tools" aria-label="関連ページ">
+    <h2>次に見るなら</h2>
+    <div class="related-tools-list">
+      <a class="related-tool-link" href="../fukugyo-zeikin/"><span class="icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h5"/><circle cx="16" cy="16" r="2.5"/></svg></span><span class="related-tool-text"><span class="related-tool-title">副業の税金計算機(20万円ルール・住民税)</span><span class="related-tool-comment">所得税・住民税と確定申告が要るかを確認</span></span></a>
+      <a class="related-tool-link" href="../ai-subsc-keihi/"><span class="icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="7" y1="15" x2="11" y2="15"/></svg></span><span class="related-tool-text"><span class="related-tool-title">AIサブスク(ChatGPT・Claude等)の経費計算機</span><span class="related-tool-comment">AI代のうち経費にできる額と仕訳を確認</span></span></a>
+      <a class="related-tool-link" href="../keihi-anbun/"><span class="icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v19l-3-2-3 2-3-2-3 2V2z"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></span><span class="related-tool-text"><span class="related-tool-title">副業の経費按分計算機</span><span class="related-tool-comment">電気代・家賃などを時間や面積で按分</span></span></a>
+    </div>
+    <h3 class="related-sub">同じカテゴリ(計算機)のページ</h3>
+    <div class="related-tools-list related-compact">
+      <a class="related-tool-link" href="../denki-dai/"><span class="icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><span class="related-tool-title">在宅ワークのパソコン電気代計算機</span></a>
+      <a class="related-tool-link" href="../douga-ryokin/"><span class="icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="1.5"/><path d="M16 10.5 21 7v10l-5-3.5z"/></svg></span><span class="related-tool-title">動画作成AIツールの月額料金シミュレーター</span></a>
+      <a class="related-tool-link" href="../genka-shokyaku/"><span class="icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="4" height="17"/><rect x="10" y="9" width="4" height="12"/><rect x="17" y="14" width="4" height="7"/></svg></span><span class="related-tool-title">減価償却費計算機</span></a>
+      <a class="related-tool-link" href="../getsugaku-goukei/"><span class="icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="related-tool-title">AI副業 月間コスト合計シミュレーター</span></a>
+      <a class="related-tool-link" href="../fuyou-fukugyo/"><span class="icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 15.5c.6-.3 1.3-.5 2-.5 2.2 0 4 1.8 4 4"/></svg></span><span class="related-tool-title">扶養内の副業計算機(パート・主婦・学生)</span></a>
+      <a class="related-tool-link" href="../furusato-nozei/"><span class="icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="related-tool-title">ふるさと納税 控除上限額シミュレーター(副業対応)</span></a>
+    </div>
+  </nav>
+  <!-- related:end -->
+
+</main>
+
+<footer class="site-footer">
+  <p>このページの一部のリンクは紹介(アフィリエイト)リンクで、該当箇所に「PR」と表示しています。リンク経由で申し込まれると当サイトに紹介料が入ることがあります。紹介料の有無は、本文の記載内容・計算結果に影響させていません。</p>
+  <p>本ページの内容は一般的な考え方の紹介であり、税務上の助言ではありません。実際の判定は、税務署や税理士にご確認のうえご自身の判断で行ってください。</p>
+  <p><a href="../#about">運営者情報・プライバシーポリシー・お問い合わせ</a></p>
+  <p>同じ作者の計算ツール: <a href="https://uuhai-keisan.github.io/">uuhai計算帳</a>(仕事と暮らしの計算)</p>
+</footer>
+
+<script src="../ga.js?v=20261124"></script>
+<script src="script.js?v=20261202"></script>
+</body>
+</html>
