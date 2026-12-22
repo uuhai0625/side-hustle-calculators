@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=20261129">
+<link rel="stylesheet" href="../style.css?v=20261223">
 <style>
 #result-card .result-sub { text-align: left; font-family: inherit; }
 #result-card .result-advice ul { margin: 0; padding-left: 1.2em; }
@@ -41,7 +41,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-23",
   "mainEntity": [
     { "@type": "Question", "name": "会社員の副業でもインボイスの登録は必要ですか?", "acceptedAnswer": { "@type": "Answer", "text": "義務ではありません。前々年の売上が1,000万円以下(前年1〜6月の売上か給与の支払額も1,000万円以下)なら、登録しなければ消費税を納めなくてよい免税事業者のままです。登録すると、売上が少なくても消費税を納めることになります。取引先が会社や個人事業主で、登録を求められているかどうかが決め手になります。" } },
     { "@type": "Question", "name": "2割特例はいつまで使えますか?", "acceptedAnswer": { "@type": "Answer", "text": "個人は2026年分の申告までです。2027年分と2028年分は、個人だけが使える3割特例(売上の消費税の30%を納める)に変わります。どちらも、登録しなければ免税事業者だった人が対象で、事前の届出は要らず、確定申告書に書くだけで使えます。" } },
@@ -65,7 +65,7 @@
     "priceCurrency": "JPY"
   },
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-22"
+  "dateModified": "2026-12-23"
 }
 </script>
 <!-- breadcrumb-ld:start 自動生成: _tools/build_nav.py(手編集すると次回実行で上書きされる) -->
@@ -92,18 +92,8 @@
   <!-- breadcrumb:start 自動生成: _tools/build_nav.py(手編集すると次回実行で上書きされる) -->
   <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../">トップ</a></li><li><a href="../#calc">計算機</a></li><li aria-current="page">インボイス登録の判定と消費税の計算機(副業向け)</li></ol></nav>
   <!-- breadcrumb:end -->
-  <p class="stage-note">AIでイラスト・文章・動画などを作って売る副業の人が、インボイス(適格請求書発行事業者)に登録するかを決めるための計算機です。売上と経費を入れると、登録した場合に納める消費税の目安を、使える計算方法ごとに比べます。登録しない場合に取引先の負担がいくら増えるかもわかります。このページには広告(PR)を含み、該当箇所に「PR」と表示しています。</p>
-
-  <div class="manner-box show">
-    <h2>結論(2026年12月時点)</h2>
-    <ul>
-      <li><strong>給与の副業は関係ない:</strong> アルバイト・パートなど給与でもらう副業は、消費税もインボイスも関係ありません。この計算機には、業務委託の報酬や作品の販売の売上だけを入れます。</li>
-      <li><strong>登録は義務ではない:</strong> 前々年の売上が1,000万円以下(前年1〜6月の売上か給与の支払額も1,000万円以下)なら、登録しなければ消費税は納めなくてよい(免税事業者)。登録すると、売上が少なくても納めます。</li>
-      <li><strong>登録した場合の軽くなる計算:</strong> 2026年分は<strong>2割特例</strong>(売上の消費税の20%)、2027年分・2028年分は個人だけの<strong>3割特例</strong>(30%)。どちらも届出は要りません。2029年分からは、本則課税か簡易課税(イラスト・文章・動画は50%)です。</li>
-      <li><strong>登録しない場合:</strong> 取引先が一般課税(本則課税)で申告していると、払った消費税の一部しか差し引けず、取引先の負担が増えます。差し引ける割合は2026年10月〜2028年9月が70%、その後2030年9月までが50%です。取引先が簡易課税や特例を使っていれば、取引先の負担は変わりません。</li>
-      <li><strong>やめる期限:</strong> 2028年分から登録をやめるなら、2027年12月17日までに登録取消届出書を出します。免税事業者から新しく登録した人は、登録した日から2年を過ぎる日を含む年まではやめられません。</li>
-    </ul>
-  </div>
+  <p class="stage-note">売上と経費を入れると、インボイスに登録した場合に納める消費税と、登録しない場合に取引先の負担がいくら増えるかの目安がわかります。このページには広告(PR)を含み、該当箇所に「PR」と表示しています。</p>
+  <p class="stage-note key-note"><strong>結論:</strong> 前々年の売上が1,000万円以下なら、原則、登録は義務ではなく、登録しなければ消費税は納めません。<a href="#joken">くわしい条件</a></p>
 
   <div class="calc-layout">
   <div class="calc-card">
@@ -153,6 +143,17 @@
     </div>
     <p class="result-note">コピーするURLには、選んだ年・売り先と、入力した売上・経費が含まれます。</p>
   </div>
+  </div>
+
+  <div class="manner-box show">
+    <h2 id="joken">結論のくわしい条件(2026年12月時点)</h2>
+    <ul class="key-note">
+      <li><strong>給与の副業は関係ない:</strong> アルバイト・パートなど給与でもらう副業は、消費税もインボイスも関係ありません。この計算機には、業務委託の報酬や作品の販売の売上だけを入れます。</li>
+      <li><strong>登録は義務ではない:</strong> 前々年の売上が1,000万円以下(前年1〜6月の売上か給与の支払額も1,000万円以下)なら、登録しなければ消費税は納めなくてよい(免税事業者)。登録すると、売上が少なくても納めます。</li>
+      <li><strong>登録した場合の軽くなる計算:</strong> 2026年分は<strong>2割特例</strong>(売上の消費税の20%)、2027年分・2028年分は個人だけの<strong>3割特例</strong>(30%)。どちらも届出は要りません。2029年分からは、本則課税か簡易課税(イラスト・文章・動画は50%)です。</li>
+      <li><strong>登録しない場合:</strong> 取引先が一般課税(本則課税)で申告していると、払った消費税の一部しか差し引けず、取引先の負担が増えます。差し引ける割合は2026年10月〜2028年9月が70%、その後2030年9月までが50%です。取引先が簡易課税や特例を使っていれば、取引先の負担は変わりません。</li>
+      <li><strong>やめる期限:</strong> 2028年分から登録をやめるなら、2027年12月17日までに登録取消届出書を出します。免税事業者から新しく登録した人は、登録した日から2年を過ぎる日を含む年まではやめられません。</li>
+    </ul>
   </div>
 
   <div class="detail-section" id="hikaku">

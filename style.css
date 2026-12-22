@@ -937,6 +937,9 @@ html.qshow .share-row { display: flex; }
   color: var(--ink-sub);
 }
 .manner-box li { margin-bottom: 6px; }
+/* 結論の文は補足の灰色でなく本文の色にする(2026-12-23、invoice・fuyou・ai-subsc-keihi) */
+.stage-note.key-note, .manner-box ul.key-note { color: var(--ink); font-size: 0.94rem; }
+.calc-layout + .manner-box:has(.key-note) { margin-top: 24px; }
 
 /* ---- 層別おすすめ(パッと見て分かるカード形式) ---- */
 .persona-grid {

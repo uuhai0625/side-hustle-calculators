@@ -27,13 +27,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=20261129">
+<link rel="stylesheet" href="../style.css?v=20261223">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "datePublished": "2026-11-24",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-23",
   "mainEntity": [
     { "@type": "Question", "name": "2026年は扶養の線が変わったのですか?", "acceptedAnswer": { "@type": "Answer", "text": "変わりました。令和8年度の税制改正で、2026年分から配偶者控除・扶養控除の対象になる合計所得の上限が58万円から62万円に、勤労学生控除は85万円以下から89万円以下になりました。パートの給与だけなら、配偶者控除・扶養控除の線は年収136万円です。健康保険の扶養(130万円など)は税金とは別の決まりで、こちらは変わっていません(19〜23歳未満は2025年10月から150万円)。" } },
     { "@type": "Question", "name": "副業の売上と所得、どちらで扶養を判定しますか?", "acceptedAnswer": { "@type": "Answer", "text": "税金の扶養は合計所得金額で判定するので、副業は売上から経費を引いた所得で数えます。健康保険の扶養は年間の収入の見込みで判定し、副業の経費を引くかどうかは加入している健康保険(健保組合)によって違います。この計算機では、売上で数えた場合と経費を引いた場合の両方を出しています。" } },
@@ -57,7 +57,7 @@
     "priceCurrency": "JPY"
   },
   "datePublished": "2026-11-24",
-  "dateModified": "2026-12-22"
+  "dateModified": "2026-12-23"
 }
 </script>
 <!-- breadcrumb-ld:start 自動生成: _tools/build_nav.py(手編集すると次回実行で上書きされる) -->
@@ -84,18 +84,8 @@
   <!-- breadcrumb:start 自動生成: _tools/build_nav.py(手編集すると次回実行で上書きされる) -->
   <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../">トップ</a></li><li><a href="../#calc">計算機</a></li><li aria-current="page">扶養内の副業計算機(パート・主婦・学生)</li></ol></nav>
   <!-- breadcrumb:end -->
-  <p class="stage-note">家族の扶養に入っているパート・主婦(主夫)・学生の方が、AI副業を始める前に「扶養から外れないか」を確かめる計算機です。パートの給与と副業の売上・経費を入れると、税金と健康保険の扶養の判定と、副業の売上をあといくら増やせるかの目安がわかります。このページに広告(PR)はありません。</p>
-
-  <div class="manner-box show">
-    <h2>結論(2026年分)</h2>
-    <ul>
-      <li><strong>税金の扶養:</strong> パートの給与だけなら<strong>年収136万円まで</strong>(合計所得62万円以下)が、配偶者控除・扶養控除の対象です。副業がある場合は、売上から経費を引いた額も足して判定します。よく聞く「103万円の壁」は、2026年分はこの136万円になりました。</li>
-      <li><strong>配偶者・19〜22歳の子:</strong> 62万円を超えても、配偶者特別控除(133万円まで)や特定親族特別控除(123万円まで)で、家族の控除は段階的に減ります。</li>
-      <li><strong>健康保険の扶養:</strong> 年間の収入の見込みが<strong>130万円未満</strong>(19〜22歳は150万円未満、60歳以上は180万円未満)。副業の経費を引くかどうかは健保によって違います。</li>
-      <li><strong>本人の税金:</strong> 合計所得が45万円を超えると住民税(東京23区などの目安)、104万円を超えると所得税がかかり始めます。</li>
-      <li><strong>「106万円の壁」はなくなりました:</strong> パート先で社会保険に入るかどうかの年収の線でしたが、2026年10月1日に撤廃されました。今は、週20時間以上働く・学生でない・勤め先の厚生年金の加入者が51人以上(2027年10月から36人以上)などの条件で決まります。当てはまると、年収130万円未満でも家族の扶養から外れます。副業の売上では変わりません。→ <a href="https://kanyu-line.uuhai0625.workers.dev/">パート先の社会保険に入るかを確かめる(同じ作者の無料ツール)</a></li>
-    </ul>
-  </div>
+  <p class="stage-note">パートの給与と副業の売上・経費を入れると、税金と健康保険の扶養の判定と、副業の売上をあといくら増やせるかの目安がわかります。このページに広告(PR)はありません。</p>
+  <p class="stage-note key-note"><strong>結論(2026年分):</strong> 税金の扶養は合計所得62万円以下(給与だけなら年収136万円まで)、健康保険の扶養は年間の収入の見込みが130万円未満が目安です。年齢や勤め先で変わります。<a href="#joken">くわしい条件</a></p>
 
   <div class="calc-layout">
   <div class="calc-card">
@@ -145,6 +135,17 @@
     </div>
     <p class="result-note">コピーするURLには、扶養の種類と、入力した給与・交通費・売上・経費が含まれます(60歳以上・障害のチェックは含めません)。</p>
   </div>
+  </div>
+
+  <div class="manner-box show">
+    <h2 id="joken">結論のくわしい条件(2026年分)</h2>
+    <ul class="key-note">
+      <li><strong>税金の扶養:</strong> パートの給与だけなら<strong>年収136万円まで</strong>(合計所得62万円以下)が、配偶者控除・扶養控除の対象です。副業がある場合は、売上から経費を引いた額も足して判定します。よく聞く「103万円の壁」は、2026年分はこの136万円になりました。</li>
+      <li><strong>配偶者・19〜22歳の子:</strong> 62万円を超えても、配偶者特別控除(133万円まで)や特定親族特別控除(123万円まで)で、家族の控除は段階的に減ります。</li>
+      <li><strong>健康保険の扶養:</strong> 年間の収入の見込みが<strong>130万円未満</strong>(19〜22歳は150万円未満、60歳以上は180万円未満)。副業の経費を引くかどうかは健保によって違います。</li>
+      <li><strong>本人の税金:</strong> 合計所得が45万円を超えると住民税(東京23区などの目安)、104万円を超えると所得税がかかり始めます。</li>
+      <li><strong>「106万円の壁」はなくなりました:</strong> パート先で社会保険に入るかどうかの年収の線でしたが、2026年10月1日に撤廃されました。今は、週20時間以上働く・学生でない・勤め先の厚生年金の加入者が51人以上(2027年10月から36人以上)などの条件で決まります。当てはまると、年収130万円未満でも家族の扶養から外れます。副業の売上では変わりません。→ <a href="https://kanyu-line.uuhai0625.workers.dev/">パート先の社会保険に入るかを確かめる(同じ作者の無料ツール)</a></li>
+    </ul>
   </div>
 
   <div class="detail-section" id="lines">
