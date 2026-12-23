@@ -41,7 +41,7 @@ const RECOMMENDATIONS = {
     },
     daily: {
       headline: 'Claude Code Pro / Codex(ChatGPT Plus)クラス',
-      advice: '運営者自身の実感としても、副業でサイトやアプリを継続的に作り込むならこの価格帯から始めて十分なことが多いです。',
+      advice: '副業でサイトやアプリを継続的に作り込む使い方なら、まずこの価格帯から始め、上限に当たる頻度を見てから上位プランを検討するのが目安です。',
       highlight: [['claude', 'entry'], ['codex', 'mid']],
     },
     allday: {
