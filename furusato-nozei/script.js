@@ -369,6 +369,9 @@ function computeAndRender() {
   if (r.needsFinalReturn) {
     notices.push('副業所得が年20万円を超えているため、原則として確定申告が必要になり、ワンストップ特例制度は利用できません。');
   }
+  if (!r.needsFinalReturn && r.sideTaxableIncome > 0) {
+    notices.push('副業所得が20万円以下でも、住民税の申告をするとワンストップ特例は対象外になります。ふるさと納税の全額と副業の所得を入れて、確定申告をしてください。');
+  }
   if (r.blueAbsorbed) {
     notices.push('副業の利益が青色申告特別控除額の範囲内に収まっているため、総所得金額への算入額は0円です(上限額は給与のみの場合とほぼ変わりません)。');
   }
@@ -402,7 +405,7 @@ function computeAndRender() {
   affCard.classList.toggle('show', r.limit > 0);
   rakutenCard.classList.toggle('show', r.limit > 0);
   resultMeaning.hidden = r.limit <= 0;
-  const procedure = r.needsFinalReturn ? '確定申告' : '確定申告(または条件を満たす場合はワンストップ特例)';
+  const procedure = r.needsFinalReturn || r.sideTaxableIncome > 0 ? '確定申告' : '確定申告(または条件を満たす場合はワンストップ特例)';
   resultMeaning.textContent = `この金額までの寄附なら、同じ年の寄附の合計について${procedure}の手続きをした場合、自己負担は2,000円で収まる目安です(概算。他の控除や入力内容により変わります)。`;
   resultJump.hidden = r.limit <= 0;
   affSub.textContent = `楽天ふるさと納税の検索結果が新しいタブで開きます(全価格帯の表示)。寄附額の合計が上限額の目安(¥${Math.round(r.limit).toLocaleString('ja-JP')})より少なめになるように選んでください。`;
