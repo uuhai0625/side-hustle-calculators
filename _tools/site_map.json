@@ -130,6 +130,11 @@
      "slug": "denki-dai",
      "query": "",
      "reason": "按分する電気代そのものを試算"
+    },
+    {
+     "slug": "chobo-template",
+     "query": "",
+     "reason": "割合を書くと経費の額が出る無料のエクセル"
     }
    ]
   },
@@ -174,6 +179,11 @@
      "slug": "line-stamp-kankyo",
      "query": "",
      "reason": "制作用モニター・外付けストレージの選び方"
+    },
+    {
+     "slug": "chobo-template",
+     "query": "",
+     "reason": "売上と経費をつける無料のエクセルと用紙"
     }
    ]
   },
@@ -272,6 +282,11 @@
      "slug": "furusato-nozei",
      "query": "",
      "reason": "経費を引いた所得でふるさと納税の上限を試算"
+    },
+    {
+     "slug": "chobo-template",
+     "query": "",
+     "reason": "売上と経費をつける無料のエクセルと用紙"
     }
    ]
   },
@@ -617,6 +632,28 @@
      "slug": "genre-erabi",
      "query": "",
      "reason": "ほかのAI副業と費用・取り分を比較"
+    }
+   ]
+  },
+  "chobo-template": {
+   "category": "calc",
+   "label": "副業の帳簿テンプレート(エクセル・手書き用)",
+   "icon": "<path d=\"M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2z\"/><path d=\"M9 3v18\"/><path d=\"M12 8h4M12 12h4M12 16h4\"/>",
+   "next": [
+    {
+     "slug": "fukugyo-zeikin",
+     "query": "",
+     "reason": "帳簿の合計を入れて、確定申告が要るかを確認"
+    },
+    {
+     "slug": "ai-subsc-keihi",
+     "query": "",
+     "reason": "AI代のうち経費にできる額を計算"
+    },
+    {
+     "slug": "keihi-anbun",
+     "query": "",
+     "reason": "家賃・通信費の副業の割合を計算"
     }
    ]
   }
